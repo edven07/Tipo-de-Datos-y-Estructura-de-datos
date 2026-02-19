@@ -1,4 +1,5 @@
 #include <iostream>
+#include <vector> 
 using namespace std;
 
 struct Alumno {
@@ -12,7 +13,9 @@ int main(){
     cout << "Edades de los alumnos de la clase: " << endl;
     
     for (int i = 0; i < 3; i++){
-        cout << "Alumno" << i + 1 << ":" << edades[i] << " years" << endl;
+        cout << "Alumno" << i + 1 << ": " << edades[i] << " years" << endl;
     }
+
+    vector<float> notas = {93,87.3, 75};
     return 0;
 }
