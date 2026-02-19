@@ -18,12 +18,16 @@ int main(){
         cout << "Alumno" << i + 1 << ": " << edades[i] << " years" << endl;
     }
 
+    cout << "\n" << endl;
+
     vector<float> notas = {93,87.3, 75};
     float suma = 0;
     for (float n : notas){
         suma += n;   
     }
     cout << "El promedio de las notas del Vector es: " << suma / notas.size() << endl;
+
+    cout << "\n" << endl;
 
     list<string> nombres;
     nombres.push_back("Ana");
@@ -35,9 +39,9 @@ int main(){
         cout << nombre << endl;
     }
 
-    cout << "----------------------" << endl;
+    cout << "\n" << endl;
 
-    // 🔹 4. Uso de struct con vector
+
     vector<Alumno> grupo;
 
     grupo.push_back({"Ana", 85.3, 21});
